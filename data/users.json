@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "user_id": "07eaa9df-d7b8-4306-bb9f-97d215333c42",
+    "username": "admin",
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "email": "admin@medipredict.com",
+    "full_name": "System Administrator",
+    "role": "admin",
+    "created_at": "2026-06-02T21:19:47.947325",
+    "age": 30,
+    "gender": "Other"
+  },
+  "manorama": {
+    "user_id": "85b3c44c-24ac-457a-b527-e79d5e5c4b26",
+    "username": "manorama",
+    "password": "12081cac251cc8dd2ed9a1b0baf31b71266a96e83cfaf38964a780530ebf13ed",
+    "email": "kashishsingh2371@gmail.com",
+    "full_name": "manoramagahelot",
+    "role": "user",
+    "created_at": "2026-06-02T21:20:39.580938",
+    "age": 25,
+    "gender": "Female"
+  }
+}

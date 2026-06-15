@@ -1,0 +1,413 @@
+[
+  {
+    "record_id": "ce0a5364-aa9f-4681-ba6b-cb1c1eb628ed",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T01:19:08.632601",
+    "symptoms": [
+      "cough",
+      "dizziness",
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Flu (Influenza)",
+        "confidence": 28.9,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "COVID-19",
+        "confidence": 26.5,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Asthma",
+        "confidence": 20.0,
+        "severity": "High"
+      }
+    ],
+    "top_prediction": "Flu (Influenza)"
+  },
+  {
+    "record_id": "f1360cb3-b27d-4e55-bcd4-b39c48c0d492",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T01:32:46.168142",
+    "symptoms": [
+      "chest pain",
+      "shortness of breath",
+      "dizziness",
+      "fatigue"
+    ],
+    "predictions": [
+      {
+        "disease": "Hypertension",
+        "confidence": 60.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Pneumonia",
+        "confidence": 45.0,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Anemia",
+        "confidence": 45.0,
+        "severity": "Moderate"
+      }
+    ],
+    "top_prediction": "Hypertension"
+  },
+  {
+    "record_id": "0a2eb83a-118e-44c4-862f-355142f54189",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T01:38:29.607673",
+    "symptoms": [
+      "abdominal pain",
+      "cough",
+      "headache",
+      "joint pain"
+    ],
+    "predictions": [
+      {
+        "disease": "Typhoid",
+        "confidence": 30.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Flu (Influenza)",
+        "confidence": 27.4,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "COVID-19",
+        "confidence": 25.1,
+        "severity": "Critical"
+      }
+    ],
+    "top_prediction": "Typhoid"
+  },
+  {
+    "record_id": "0a3ce012-d6ca-4767-966d-5894daca2847",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T01:45:42.120835",
+    "symptoms": [
+      "severe headache",
+      "dizziness",
+      "blurred vision",
+      "nausea"
+    ],
+    "predictions": [
+      {
+        "disease": "Migraine",
+        "confidence": 60.0,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "Hypertension",
+        "confidence": 30.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Dengue Fever",
+        "confidence": 27.4,
+        "severity": "Critical"
+      }
+    ],
+    "top_prediction": "Migraine"
+  },
+  {
+    "record_id": "87ad4ca4-379f-43f7-b772-df22c024cadb",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T19:34:18.601370",
+    "symptoms": [
+      "abdominal pain",
+      "joint pain",
+      "muscle pain",
+      "stomach cramps",
+      "weakness"
+    ],
+    "predictions": [
+      {
+        "disease": "Arthritis",
+        "confidence": 31.4,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "Typhoid",
+        "confidence": 28.5,
+        "severity": "High"
+      },
+      {
+        "disease": "Dengue Fever",
+        "confidence": 26.0,
+        "severity": "Critical"
+      }
+    ],
+    "top_prediction": "Arthritis"
+  },
+  {
+    "record_id": "8037ad19-7ac4-4c1c-a61e-8304a9900c29",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T20:30:40.034450",
+    "symptoms": [
+      "abdominal pain",
+      "high fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Typhoid",
+        "confidence": 17.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Malaria",
+        "confidence": 15.4,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Dengue Fever",
+        "confidence": 15.4,
+        "severity": "Critical"
+      }
+    ],
+    "top_prediction": "Typhoid"
+  },
+  {
+    "record_id": "8138e18f-7c10-4d15-932d-5e48954471a2",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T20:30:44.467072",
+    "symptoms": [
+      "abdominal pain",
+      "high fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Typhoid",
+        "confidence": 17.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Malaria",
+        "confidence": 15.4,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Dengue Fever",
+        "confidence": 15.4,
+        "severity": "Critical"
+      }
+    ],
+    "top_prediction": "Typhoid"
+  },
+  {
+    "record_id": "bb992583-8b51-4da7-9c7f-390fa19feb95",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T20:33:31.146568",
+    "symptoms": [
+      "abdominal pain",
+      "cough with phlegm"
+    ],
+    "predictions": [
+      {
+        "disease": "Pneumonia",
+        "confidence": 17.0,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Typhoid",
+        "confidence": 17.0,
+        "severity": "High"
+      }
+    ],
+    "top_prediction": "Pneumonia"
+  },
+  {
+    "record_id": "8e4b29ca-ddfa-41e2-bc46-0f7c8c31f9e5",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T20:34:21.499498",
+    "symptoms": [
+      "abdominal pain",
+      "cough with phlegm"
+    ],
+    "predictions": [
+      {
+        "disease": "Pneumonia",
+        "confidence": 17.0,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Typhoid",
+        "confidence": 17.0,
+        "severity": "High"
+      }
+    ],
+    "top_prediction": "Pneumonia"
+  },
+  {
+    "record_id": "6f83e073-623e-42e0-b571-7e4cc9bfdfe7",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T21:03:05.622311",
+    "symptoms": [
+      "body aches",
+      "chest pain"
+    ],
+    "predictions": [
+      {
+        "disease": "Hypertension",
+        "confidence": 17.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Pneumonia",
+        "confidence": 17.0,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Gastroenteritis",
+        "confidence": 17.0,
+        "severity": "Moderate"
+      }
+    ],
+    "top_prediction": "Hypertension"
+  },
+  {
+    "record_id": "a97c19d8-ecc2-4416-a057-925a26ac564b",
+    "user_id": "af157ed0-030b-41a7-afcb-194e2669f6ec",
+    "username": "admin",
+    "timestamp": "2026-06-02T21:08:35.468538",
+    "symptoms": [
+      "body aches",
+      "blurred vision"
+    ],
+    "predictions": [
+      {
+        "disease": "Diabetes",
+        "confidence": 17.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Hypertension",
+        "confidence": 17.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Gastroenteritis",
+        "confidence": 17.0,
+        "severity": "Moderate"
+      }
+    ],
+    "top_prediction": "Diabetes"
+  },
+  {
+    "record_id": "ac8c6259-c847-405c-af36-4fe38aaa80c9",
+    "user_id": "85b3c44c-24ac-457a-b527-e79d5e5c4b26",
+    "username": "manorama",
+    "timestamp": "2026-06-02T21:21:45.729479",
+    "symptoms": [
+      "bleeding gums",
+      "brittle nails"
+    ],
+    "predictions": [
+      {
+        "disease": "Anemia",
+        "confidence": 17.0,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "Dengue Fever",
+        "confidence": 15.4,
+        "severity": "Critical"
+      }
+    ],
+    "top_prediction": "Anemia"
+  },
+  {
+    "record_id": "c9df3eec-59ab-4a30-95fa-981b468524e2",
+    "user_id": "07eaa9df-d7b8-4306-bb9f-97d215333c42",
+    "username": "admin",
+    "timestamp": "2026-06-02T23:00:48.335049",
+    "symptoms": [
+      "dizziness",
+      "weakness",
+      "vomiting"
+    ],
+    "predictions": [
+      {
+        "disease": "Migraine",
+        "confidence": 31.8,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "Anemia",
+        "confidence": 31.8,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "Arthritis",
+        "confidence": 17.7,
+        "severity": "Moderate"
+      }
+    ],
+    "top_prediction": "Migraine"
+  },
+  {
+    "record_id": "e062f1e3-1410-4eb8-9470-e2d23e6f4ad8",
+    "user_id": "07eaa9df-d7b8-4306-bb9f-97d215333c42",
+    "username": "admin",
+    "timestamp": "2026-06-07T22:27:54.540494",
+    "symptoms": [
+      "body aches",
+      "chest pain"
+    ],
+    "predictions": [
+      {
+        "disease": "Hypertension",
+        "confidence": 17.0,
+        "severity": "High"
+      },
+      {
+        "disease": "Pneumonia",
+        "confidence": 17.0,
+        "severity": "Critical"
+      },
+      {
+        "disease": "Gastroenteritis",
+        "confidence": 17.0,
+        "severity": "Moderate"
+      }
+    ],
+    "top_prediction": "Hypertension"
+  },
+  {
+    "record_id": "7800e40a-3042-433d-a22e-f4ddeafca733",
+    "user_id": "07eaa9df-d7b8-4306-bb9f-97d215333c42",
+    "username": "admin",
+    "timestamp": "2026-06-08T15:59:09.435178",
+    "symptoms": [
+      "bleeding gums",
+      "blisters"
+    ],
+    "predictions": [
+      {
+        "disease": "Chickenpox",
+        "confidence": 19.0,
+        "severity": "Moderate"
+      },
+      {
+        "disease": "Dengue Fever",
+        "confidence": 15.4,
+        "severity": "Critical"
+      }
+    ],
+    "top_prediction": "Chickenpox"
+  }
+]
